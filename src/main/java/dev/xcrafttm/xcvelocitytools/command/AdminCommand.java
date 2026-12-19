@@ -9,14 +9,14 @@ import net.kyori.adventure.text.format.NamedTextColor;
 
 public final class AdminCommand {
 
-    private static final String RELOAD_PERMISSION = "xcvelocitytools.admin.reload";
+    private static final String RELOAD_PERMISSION = "vxctools.admin.reload";
 
     private AdminCommand() {
     }
 
     public static CommandAPICommand build(XCVelocityToolsPlugin plugin) {
-        return new CommandAPICommand("xcvelocitytools")
-            .withAliases("xcvt")
+        return new CommandAPICommand("vxctools")
+            .withAliases("vxc")
             .withSubcommand(
                 new CommandAPICommand("reload")
                     .withPermission(RELOAD_PERMISSION)
@@ -40,7 +40,7 @@ public final class AdminCommand {
         source.sendMessage(Component.text("XCVelocityTools v" + BuildConfig.VERSION, NamedTextColor.GOLD));
         if (source.hasPermission(RELOAD_PERMISSION)) {
             source.sendMessage(Component.textOfChildren(
-                Component.text("  /xcvelocitytools reload", NamedTextColor.GREEN),
+                Component.text("  /vxctools reload", NamedTextColor.GREEN),
                 Component.text(" - ", NamedTextColor.DARK_GRAY),
                 Component.text("Reload config.yml and modules", NamedTextColor.GRAY)
             ));

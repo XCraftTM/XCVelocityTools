@@ -20,7 +20,7 @@ public final class AlertCommand {
         Component noPlayers = format.parse(config.noPlayers);
 
         return new CommandAPICommand("alert")
-            .withPermission("xcvelocitytools.command.alert")
+            .withPermission("vxctools.command.alert")
             .withOptionalArguments(new GreedyStringArgument("message"))
             .executes((source, args) -> {
                 String rawMessage = (String) args.get("message");

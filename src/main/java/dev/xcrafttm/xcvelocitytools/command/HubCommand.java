@@ -54,7 +54,7 @@ public final class HubCommand {
 
         return new CommandAPICommand(primary)
             .withAliases(extraAliases)
-            .withPermission("xcvelocitytools.command.hub")
+            .withPermission("vxctools.command.hub")
             .executesConsole((console, args) -> {
                 console.sendMessage(Component.text("Only players can run this command.", NamedTextColor.RED));
             })
@@ -66,7 +66,7 @@ public final class HubCommand {
 
                 if (currentServerName != null
                     && blockedServers.contains(currentServerName.toLowerCase(Locale.ROOT))
-                    && !player.hasPermission("xcvelocitytools.command.hub.bypass." + currentServerName)) {
+                    && !player.hasPermission("vxctools.command.hub.bypass." + currentServerName)) {
                     player.sendMessage(blockedMessage);
                     return;
                 }

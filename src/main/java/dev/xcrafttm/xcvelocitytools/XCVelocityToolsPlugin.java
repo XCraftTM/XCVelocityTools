@@ -27,7 +27,7 @@ import net.kyori.adventure.text.Component;
 import org.slf4j.Logger;
 
 @Plugin(
-    id = "xc-velocity-tools",
+    id = "vxctools",
     name = "XCVelocityTools",
     version = BuildConfig.VERSION,
     description = "Lightweight Velocity proxy utility plugin",

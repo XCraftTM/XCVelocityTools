@@ -163,7 +163,7 @@ public class PluginConfig extends OkaeriConfig {
         @CustomKey("blocked-message")
         public String blockedMessage = "<red>You cannot use this command on this server.";
 
-        @Comment("Players with permission xcvelocitytools.command.hub.bypass.<server> can bypass this list.")
+        @Comment("Players with permission vxctools.command.hub.bypass.<server> can bypass this list.")
         @CustomKey("blocked-servers")
         public List<String> blockedServers = List.of();
     }

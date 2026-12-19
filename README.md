@@ -5,7 +5,7 @@ Lightweight, modern proxy utility plugin for **Velocity 3.4+ and 4.x**, built pu
 ## Features
 
 - **Commands** (powered by shaded [CommandAPI](https://github.com/CommandAPI/CommandAPI)):
-  - `/xcvelocitytools` (`/xcvt`) — plugin info and `/xcvelocitytools reload`
+  - `/vxctools` (`/vxc`) — plugin info and `/vxctools reload`
   - `/alert <message>` — broadcast a proxy-wide announcement
   - `/find <player>` — locate a player's current backend server
   - `/send <player|server|all|current> <target>` — transfer players between backend servers (disabled by default to keep Velocity's built-in `/send`)
@@ -24,16 +24,16 @@ Lightweight, modern proxy utility plugin for **Velocity 3.4+ and 4.x**, built pu
 
 | Permission | Description |
 | --- | --- |
-| `xcvelocitytools.admin.reload` | Run `/xcvelocitytools reload` |
-| `xcvelocitytools.command.alert` | Run `/alert` |
-| `xcvelocitytools.command.find` | Run `/find` |
-| `xcvelocitytools.command.send` | Run `/send` |
-| `xcvelocitytools.command.hub` | Run `/hub` (and configured aliases) |
-| `xcvelocitytools.command.hub.bypass.<server>` | Bypass `blocked-servers` check for `/hub` |
+| `vxctools.admin.reload` | Run `/vxctools reload` |
+| `vxctools.command.alert` | Run `/alert` |
+| `vxctools.command.find` | Run `/find` |
+| `vxctools.command.send` | Run `/send` |
+| `vxctools.command.hub` | Run `/hub` (and configured aliases) |
+| `vxctools.command.hub.bypass.<server>` | Bypass `blocked-servers` check for `/hub` |
 
 ## Configuration
 
-Configuration is stored in `plugins/xc-velocity-tools/config.yml` and managed by shaded [Okaeri Configs](https://github.com/OkaeriPoland/okaeri-configs). Supported text formats: `MINIMESSAGE`, `LEGACY_AMPERSAND`, `LEGACY_SECTION`, and `GSON`.
+Configuration is stored in `plugins/vxctools/config.yml` and managed by shaded [Okaeri Configs](https://github.com/OkaeriPoland/okaeri-configs). Supported text formats: `MINIMESSAGE`, `LEGACY_AMPERSAND`, `LEGACY_SECTION`, and `GSON`.
 
 ## Building
 

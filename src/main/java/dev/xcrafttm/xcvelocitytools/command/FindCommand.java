@@ -20,7 +20,7 @@ public final class FindCommand {
         Component missingPlayer = format.parse(config.missingPlayer);
 
         return new CommandAPICommand("find")
-            .withPermission("xcvelocitytools.command.find")
+            .withPermission("vxctools.command.find")
             .withOptionalArguments(
                 new StringArgument("player").replaceSuggestions(
                     ArgumentSuggestions.strings(info -> server.getAllPlayers().stream()

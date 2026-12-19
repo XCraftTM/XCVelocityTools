@@ -27,7 +27,7 @@ public final class SendCommand {
         Component notOnServer = format.parse(config.notOnServer);
 
         return new CommandAPICommand("send")
-            .withPermission("xcvelocitytools.command.send")
+            .withPermission("vxctools.command.send")
             .withOptionalArguments(
                 new StringArgument("selector").replaceSuggestions(
                     ArgumentSuggestions.strings(info -> {
